@@ -2411,7 +2411,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Configure how Bloxstrap should look..
+        ///   Looks up a localized string similar to Configure how MOLDOVANTRAP should look..
         /// </summary>
         public static string Menu_Appearance_Description {
             get {
@@ -3536,7 +3536,7 @@ namespace Bloxstrap.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Bloxstrap Settings.
+        ///   Looks up a localized string similar to MOLDOVANTRAP  Settings.
         /// </summary>
         public static string Menu_Title {
             get {
